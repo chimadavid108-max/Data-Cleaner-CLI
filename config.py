@@ -1,0 +1,2 @@
+APP_NAME = "Data Cleaner"
+DIVIDER_WIDTH = 48
