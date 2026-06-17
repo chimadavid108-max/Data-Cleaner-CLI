@@ -12,6 +12,7 @@ and produces a statistical summary.
 - Statistical summary: count, mean, range, unique chars
 
 ## Structure
+```
 data_cleaner/
 ├── main.py
 ├── config.py
@@ -23,7 +24,7 @@ data_cleaner/
 └── ui/
     ├── display.py
     └── cli.py
-
+```
 ## How to Run
 python main.py
 
